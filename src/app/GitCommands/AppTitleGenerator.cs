@@ -39,7 +39,7 @@ public sealed class AppTitleGenerator : IAppTitleGenerator
     {
         if (string.IsNullOrWhiteSpace(workingDir) || !isValidWorkingDir)
         {
-            return AppSettings.ApplicationName;
+            return AppSettings.ApplicationName + " [m35 fork]";
         }
 
         if (string.IsNullOrWhiteSpace(branchName))
@@ -55,7 +55,7 @@ public sealed class AppTitleGenerator : IAppTitleGenerator
 #if DEBUG
         return $"{pathName}{description} ({branchName}) - {AppSettings.ApplicationName}{_extraInfo}";
 #else
-        return $"{pathName}{description} ({branchName}) - {AppSettings.ApplicationName}";
+        return $"{pathName}{description} ({branchName}) - {AppSettings.ApplicationName}" + " [m35 fork]";
 #endif
 
         static string? GetFileName(string? path)
