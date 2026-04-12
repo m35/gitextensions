@@ -143,8 +143,9 @@ public sealed partial class FileStatusList : GitModuleControl
             }
         ];
 
-        tsmiDiffFirstToSelected.Font = new Font(tsmiDiffFirstToSelected.Font, FontStyle.Bold);
-        tsmiResetFileToParent.Font = new Font(tsmiResetFileToParent.Font, FontStyle.Bold);
+        // Hack: Disable appearance of default options - m35
+        // tsmiDiffFirstToSelected.Font = new Font(tsmiDiffFirstToSelected.Font, FontStyle.Bold);
+        // tsmiResetFileToParent.Font = new Font(tsmiResetFileToParent.Font, FontStyle.Bold);
 
         base.Enter += FileStatusList_Enter;
 
